@@ -1,3 +1,8 @@
+# Minor Version Update Bouleuterion - 3 - 0
+
+## Framework
+- Updated to Project Overhaul version Brick - 1 - 0
+
 # Minor Version Update Bouleuterion - 2 - 0
 
 ## Framework
